@@ -1,0 +1,10 @@
+Package: com.robloxguest12.roundycorners
+Name: Roundy Corners
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: System-wide rounded screen corners with an adjustable radius, live updates and a Settings preference pane.
+Maintainer: RobloxGuest12
+Author: RobloxGuest12
+Icon: Resources/icon.png
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3), firmware (>= 15.0), firmware (<< 17.0)

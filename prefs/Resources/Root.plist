@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>title</key>
+	<string>Roundy Corners</string>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>General</string>
+			<key>footerText</key>
+			<string>Changes apply instantly — no respring required.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Enabled</string>
+			<key>defaults</key>
+			<string>com.robloxguest12.roundycorners</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>default</key>
+			<true/>
+			<key>PostNotification</key>
+			<string>com.robloxguest12.roundycorners/PrefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Corner Radius</string>
+			<key>footerText</key>
+			<string>Black corner mask size, from 0 (none) to 100 points.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>label</key>
+			<string>Radius</string>
+			<key>defaults</key>
+			<string>com.robloxguest12.roundycorners</string>
+			<key>key</key>
+			<string>radius</string>
+			<key>default</key>
+			<real>20</real>
+			<key>min</key>
+			<real>0</real>
+			<key>max</key>
+			<real>100</real>
+			<key>showValue</key>
+			<true/>
+			<key>PostNotification</key>
+			<string>com.robloxguest12.roundycorners/PrefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSTitleValueCell</string>
+			<key>id</key>
+			<string>currentRadius</string>
+			<key>label</key>
+			<string>Current Radius</string>
+			<key>defaults</key>
+			<string>com.robloxguest12.roundycorners</string>
+			<key>key</key>
+			<string>displayRadius</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Reset to Default</string>
+			<key>action</key>
+			<string>resetToDefaults:</string>
+		</dict>
+	</array>
+</dict>
+</plist>
