@@ -40,10 +40,6 @@ make clean package
 
 The generated Debian package will be placed in the `packages/` directory.
 
-## License
-
-License information will be added separately.
-
 ---
 
 Made by **RobloxGuest12**.
